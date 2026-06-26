@@ -38,12 +38,6 @@ To completely remove all simulation artifacts and restore the system to its orig
 ```bash
 sudo ./linux_compromise_sim.sh cleanup
 ```
-
----
-
-## 🔍 Investigation Manual
-For a step-by-step guide on how to hunt down these threats manually using standard Linux command-line utilities, check the [Incident Response Manual](incident_response_manual.md).
-
 ---
 
 ## 👤 About the Author
